@@ -1,0 +1,2 @@
+[2026-03-08 19:56:25.010731] Aplicación TextilPro iniciada
+[2026-03-08 19:58:27.902451] Aplicación TextilPro iniciada
